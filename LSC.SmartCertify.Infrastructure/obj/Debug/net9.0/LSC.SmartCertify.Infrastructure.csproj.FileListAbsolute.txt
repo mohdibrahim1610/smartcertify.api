@@ -1,0 +1,17 @@
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\bin\Debug\net9.0\LSC.SmartCertify.Infrastructure.deps.json
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\bin\Debug\net9.0\LSC.SmartCertify.Infrastructure.dll
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\bin\Debug\net9.0\LSC.SmartCertify.Infrastructure.pdb
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\bin\Debug\net9.0\LSC.SmartCertify.Application.dll
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\bin\Debug\net9.0\LSC.SmartCertify.Domain.dll
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\bin\Debug\net9.0\LSC.SmartCertify.Application.pdb
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\bin\Debug\net9.0\LSC.SmartCertify.Domain.pdb
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\obj\Debug\net9.0\LSC.SmartCertify.Infrastructure.csproj.AssemblyReference.cache
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\obj\Debug\net9.0\LSC.SmartCertify.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\obj\Debug\net9.0\LSC.SmartCertify.Infrastructure.AssemblyInfoInputs.cache
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\obj\Debug\net9.0\LSC.SmartCertify.Infrastructure.AssemblyInfo.cs
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\obj\Debug\net9.0\LSC.SmartCertify.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\obj\Debug\net9.0\LSC.Smar.13A16702.Up2Date
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\obj\Debug\net9.0\LSC.SmartCertify.Infrastructure.dll
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\obj\Debug\net9.0\refint\LSC.SmartCertify.Infrastructure.dll
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\obj\Debug\net9.0\LSC.SmartCertify.Infrastructure.pdb
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Infrastructure\obj\Debug\net9.0\ref\LSC.SmartCertify.Infrastructure.dll

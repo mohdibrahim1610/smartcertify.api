@@ -1,0 +1,195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|d:\\ibrahim-files\\fullstack_projects\\youtube\\smartcoding\\fullstack course\\api\\lsc.smartcertify.api\\lsc.smartcertify.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|solutionrelative:lsc.smartcertify.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|d:\\ibrahim-files\\fullstack_projects\\youtube\\smartcoding\\fullstack course\\api\\lsc.smartcertify.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|d:\\ibrahim-files\\fullstack_projects\\youtube\\smartcoding\\fullstack course\\api\\lsc.smartcertify.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|d:\\ibrahim-files\\fullstack_projects\\youtube\\smartcoding\\fullstack course\\api\\lsc.smartcertify.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|d:\\ibrahim-files\\fullstack_projects\\youtube\\smartcoding\\fullstack course\\api\\lsc.smartcertify.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|d:\\ibrahim-files\\fullstack_projects\\youtube\\smartcoding\\fullstack course\\api\\lsc.smartcertify.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|d:\\ibrahim-files\\fullstack_projects\\youtube\\smartcoding\\fullstack course\\api\\lsc.smartcertify.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C675A137-5D55-42E7-9201-FF3E2ADD8001}|LSC.SmartCertify.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE05B192-ADE7-456A-BFE5-641CA5AF46F0}|..\\LSC.SmartCertify.Infrastructure\\LSC.SmartCertify.Infrastructure.csproj|d:\\ibrahim-files\\fullstack_projects\\youtube\\smartcoding\\fullstack course\\api\\lsc.smartcertify.infrastructure\\smartcertifycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE05B192-ADE7-456A-BFE5-641CA5AF46F0}|..\\LSC.SmartCertify.Infrastructure\\LSC.SmartCertify.Infrastructure.csproj|d:\\ibrahim-files\\fullstack_projects\\youtube\\smartcoding\\fullstack course\\api\\lsc.smartcertify.infrastructure\\lsc.smartcertify.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B942D04A-4C95-4302-9B7D-6C834C488FA3}|..\\LSC.SmartCertify.Application\\LSC.SmartCertify.Application.csproj|d:\\ibrahim-files\\fullstack_projects\\youtube\\smartcoding\\fullstack course\\api\\lsc.smartcertify.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T15:07:34.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T15:04:35.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T15:03:34.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LSC.SmartCertify.API",
+              "DocumentMoniker": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\LSC.SmartCertify.API.csproj",
+              "RelativeDocumentMoniker": "LSC.SmartCertify.API.csproj",
+              "ToolTip": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\LSC.SmartCertify.API.csproj",
+              "RelativeToolTip": "LSC.SmartCertify.API.csproj",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-06T07:18:42.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T15:07:48.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAACdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T15:02:45.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T15:02:01.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SmartCertifyContext.cs",
+              "DocumentMoniker": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.Infrastructure\\SmartCertifyContext.cs",
+              "RelativeDocumentMoniker": "..\\LSC.SmartCertify.Infrastructure\\SmartCertifyContext.cs",
+              "ToolTip": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.Infrastructure\\SmartCertifyContext.cs",
+              "RelativeToolTip": "..\\LSC.SmartCertify.Infrastructure\\SmartCertifyContext.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAxwDIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T14:18:59.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LSC.SmartCertify.Infrastructure",
+              "DocumentMoniker": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.Infrastructure\\LSC.SmartCertify.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "..\\LSC.SmartCertify.Infrastructure\\LSC.SmartCertify.Infrastructure.csproj",
+              "ToolTip": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.Infrastructure\\LSC.SmartCertify.Infrastructure.csproj",
+              "RelativeToolTip": "..\\LSC.SmartCertify.Infrastructure\\LSC.SmartCertify.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-06T07:15:47.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\LSC.SmartCertify.Application\\Class1.cs",
+              "ToolTip": "D:\\Ibrahim-Files\\FullStack_Projects\\YouTube\\SmartCoding\\FullStack Course\\API\\LSC.SmartCertify.Application\\Class1.cs",
+              "RelativeToolTip": "..\\LSC.SmartCertify.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:01:52.691Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

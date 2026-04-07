@@ -1,0 +1,15 @@
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\bin\Debug\net9.0\LSC.SmartCertify.Application.deps.json
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\bin\Debug\net9.0\LSC.SmartCertify.Application.dll
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\bin\Debug\net9.0\LSC.SmartCertify.Application.pdb
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\bin\Debug\net9.0\LSC.SmartCertify.Domain.dll
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\bin\Debug\net9.0\LSC.SmartCertify.Domain.pdb
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\obj\Debug\net9.0\LSC.SmartCertify.Application.csproj.AssemblyReference.cache
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\obj\Debug\net9.0\LSC.SmartCertify.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\obj\Debug\net9.0\LSC.SmartCertify.Application.AssemblyInfoInputs.cache
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\obj\Debug\net9.0\LSC.SmartCertify.Application.AssemblyInfo.cs
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\obj\Debug\net9.0\LSC.SmartCertify.Application.csproj.CoreCompileInputs.cache
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\obj\Debug\net9.0\LSC.Smar.23547949.Up2Date
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\obj\Debug\net9.0\LSC.SmartCertify.Application.dll
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\obj\Debug\net9.0\refint\LSC.SmartCertify.Application.dll
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\obj\Debug\net9.0\LSC.SmartCertify.Application.pdb
+D:\Ibrahim-Files\FullStack_Projects\YouTube\SmartCoding\FullStack Course\API\LSC.SmartCertify.Application\obj\Debug\net9.0\ref\LSC.SmartCertify.Application.dll
